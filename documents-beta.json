@@ -164,6 +164,20 @@
         "desc": "本文件夹内容：七上所有历史学习资料",
         "files": [
           {
+            "title": "七上默写答案",
+            "icon": "📝",
+            "desc": "本资料内容：七上默写答案",
+            "date": "2026-12-02",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/七上默写答案.docx"
+          },
+          {
+            "title": "七上默写题目",
+            "icon": "📝",
+            "desc": "本资料内容：七上默写题目",
+            "date": "2026-12-02",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/七上默写题目.docx"
+          },
+          {
             "title": "七上知识清单压缩包",
             "icon": "📝",
             "desc": "本资料内容：所有七上默写的合集",
@@ -1522,74 +1536,81 @@
         "desc": "本文件夹内容：所有周练的题目和答案",
         "files": [
           {
-            "title": "周练1题目",
+            "title": "周练习1题目",
             "icon": "📝",
-            "desc": "本资料内容：周练1题目",
+            "desc": "本资料内容：周练习1题目",
             "date": "2026-09-25",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练1题目.pdf"
           },
           {
-            "title": "周练1答案",
+            "title": "周练习1答案",
             "icon": "📝",
-            "desc": "本资料内容：周练1答案",
+            "desc": "本资料内容：周练习1答案",
             "date": "2026-09-25",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练1答案.pdf"
           },
           {
-            "title": "周练2题目",
+            "title": "周练习2题目",
             "icon": "📝",
-            "desc": "本资料内容：周练2题目",
+            "desc": "本资料内容：周练习2题目",
             "date": "2026-10-02",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练2题目.pdf"
           },
           {
-            "title": "周练2答案",
+            "title": "周练习2答案",
             "icon": "📝",
-            "desc": "本资料内容：周练2答案",
+            "desc": "本资料内容：周练习2答案",
             "date": "2026-10-02",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练2答案.pdf"
           },
           {
-            "title": "周练3题目",
+            "title": "周练习3题目",
             "icon": "📝",
-            "desc": "本资料内容：周练3题目",
+            "desc": "本资料内容：周练习3题目",
             "date": "2026-10-18",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练3题目.pdf"
           },
           {
-            "title": "周练3答案",
+            "title": "周练习3答案",
             "icon": "📝",
-            "desc": "本资料内容：周练3答案",
+            "desc": "本资料内容：周练习3答案",
             "date": "2026-10-18",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练3答案.docx"
           },
           {
-            "title": "周练4题目",
+            "title": "周练习4题目",
             "icon": "📝",
-            "desc": "本资料内容：周练4题目",
+            "desc": "本资料内容：周练习4题目",
             "date": "2026-11-08",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练习4题目.pdf"
           },
           {
-            "title": "周练4答案",
+            "title": "周练习4答案",
             "icon": "📝",
-            "desc": "本资料内容：周练4答案",
+            "desc": "本资料内容：周练习4答案",
             "date": "2026-11-08",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练习4答案.pdf"
           },
           {
-            "title": "周练5题目",
+            "title": "周练习5题目",
             "icon": "📄",
-            "desc": "本资料内容：九上数学周练5",
+            "desc": "本资料内容：周练习5题目",
             "date": "2026-11-22",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练习5.pdf"
           },
           {
-            "title": "周练6题目",
+            "title": "周练习6题目",
             "icon": "📄",
-            "desc": "本资料内容：九上数学周练6",
+            "desc": "本资料内容：周练习6题目",
             "date": "2026-11-25",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练习6.pdf"
+          },
+          {
+            "title": "周练习7题目",
+            "icon": "📄",
+            "desc": "本资料内容：周练习7题目",
+            "date": "2026-12-02",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练习7.pdf"
           }
         ]
       },
@@ -1709,6 +1730,20 @@
             "desc": "本资料内容：九上数学压轴题2",
             "date": "2026-11-25",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/压轴题2.pdf"
+          },
+          {
+            "title": "圆解答训练3和4",
+            "icon": "📄",
+            "desc": "本资料内容：圆解答训练3和4",
+            "date": "2026-12-02",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/圆解答训练3和4.pdf"
+          },
+          {
+            "title": "圆知识点1",
+            "icon": "📄",
+            "desc": "本资料内容：圆知识点1",
+            "date": "2026-12-02",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/圆知识点1.pdf"
           }
         ]
       }
