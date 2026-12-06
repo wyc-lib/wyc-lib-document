@@ -5,6 +5,7 @@
     {
       "title": "加载提醒",
       "text": "如果资料库文件无法加载，请点击搜索界面右上角刷新按钮后重试",
+      "detail": "-",
       "type": "info",
       "color": "#2877b7",
       "icon": "info"
@@ -12,6 +13,7 @@
     {
       "title": "下次更新",
       "text": "正式版2027-01-01上线",
+      "detail": "-",
       "type": "success",
       "color": "#16835F",
       "icon": "success"
@@ -19,6 +21,7 @@
     {
       "title": "资料提醒",
       "text": "全年级历史资料不包含九上历史资料",
+      "detail": "-",
       "type": "warning",
       "color": "#A34700",
       "icon": "bell"
