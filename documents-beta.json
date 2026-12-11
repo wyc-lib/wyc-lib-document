@@ -1482,11 +1482,25 @@
           "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/第六单元文言文联读预习单参考答案.docx"
         },
         {
-          "title": "习作点评",
+          "title": "小院晒被写景片段赏析",
           "icon": "📝",
-          "desc": "本资料内容：习作点评",
+          "desc": "本资料内容：20261127周末小练笔优秀范例",
           "date": "2026-12-04",
           "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/习作点评.pdf"
+        },
+        {
+          "title": "苏州园林写景片段赏析",
+          "icon": "📝",
+          "desc": "本资料内容：20261204周末小练笔优秀范例",
+          "date": "2026-12-11",
+          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/苏州园林写景片段赏析.pdf"
+        },
+        {
+          "title": "周末作业生活素材加工整理",
+          "icon": "📝",
+          "desc": "本资料内容：20261211周末作业",
+          "date": "2026-12-11",
+          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周末作业生活素材加工整理.pdf"
         }
       ]
   },
@@ -1618,6 +1632,13 @@
             "desc": "本资料内容：周练习7题目",
             "date": "2026-12-02",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练习7.pdf"
+          },
+          {
+            "title": "周练习8题目",
+            "icon": "📄",
+            "desc": "本资料内容：周练习8题目",
+            "date": "2026-12-11",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练习8.pdf"
           }
         ]
       },
@@ -1793,7 +1814,21 @@
             "desc": "本资料内容：答卷",
             "date": "2026-10-10",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/答卷.pdf"
-          }    
+          },
+          {
+            "title": "AB卷答卷新版",
+            "icon": "📝",
+            "desc": "本资料内容：AB卷答卷新版",
+            "date": "2026-12-11",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/AB卷答卷新版.pdf"
+          },
+          {
+            "title": "答卷新版",
+            "icon": "📄",
+            "desc": "本资料内容：答卷新版",
+            "date": "2026-12-11",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/答卷新版.pdf"
+          }
         ]
       },
       {
@@ -1877,6 +1912,13 @@
         "desc": "本资料内容：来源于微信班级群",
         "date": "2026-11-22",
         "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/吴吴相化学卷.pdf"
+      },
+      {
+        "title": "第六章练习",
+        "icon": "📄",
+        "desc": "本资料内容：20261211回家作业",
+        "date": "2026-12-11",
+        "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/第六章练习.pdf"
       }
     ]
   },
