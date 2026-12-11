@@ -6,18 +6,9 @@
       "subtitle": "愿知识在此传递，伴你持续成长",
       "image": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/1433.png",
       "alt": "工作站背景",
-      "link": "https://wyc-work.pages.dev",
+      "link": "https://wyc-lib.pages.dev",
       "newTab": true,
       "enabled": true
-    },
-    {
-      "title": "停车坐爱枫林晚",
-      "subtitle": "秋假将至，带上好友一起去天平山赏枫吧",
-      "image": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/fall.png",
-      "alt": "秋天背景",
-      "link": "https://web.lotsmall.cn/detail/ticket?m_id=1939&id=8186v",
-      "newTab": false,
-      "enabled": false
     },
     {
       "title": "晏成致远，其道大光",
