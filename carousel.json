@@ -2,7 +2,7 @@
   "interval": 5000,
   "items": [
     {
-      "title": "欢迎访问忘忧草",
+      "title": "欢迎访问",
       "subtitle": "查看最新资料更新 →",
       "image": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/忘忧草背景.jpg",
       "alt": "工作站背景",
@@ -11,7 +11,7 @@
       "enabled": true
     },
     {
-      "title": "晏成致远，其道大光",
+      "title": "其道大光",
       "subtitle": "查看最新校园资讯 →",
       "image": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/其道大光.jpg",
       "alt": "教室背景",
@@ -29,8 +29,8 @@
       "enabled": true
     },
     {
-      "title": "2026进入倒计时",
-      "subtitle": "查看2027倒计时 →",
+      "title": "2026进入尾声",
+      "subtitle": "查看新年倒计时 →",
       "image": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/里约风景.jpg",
       "alt": "里约风景",
       "link": "https://clockhub.app/zh-CN/countdown-2027-new-year",
