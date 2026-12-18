@@ -1914,11 +1914,18 @@
     "desc": "本文件夹内容：九上历史资料。【重要通知】由于近期某人极端做法，已采取反制措施，下架所有她共享的文件资料，仅保留之前的文件！",
     "files": [
           {
-            "title": "七上总知识清单",
+            "title": "七上知识清单题目",
             "icon": "📝",
-            "desc": "本资料内容：七上总知识清单",
+            "desc": "本资料内容：七上知识清单题目",
             "date": "2026-08-26",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/七上知识清单（合）.pdf"
+          },
+          {
+            "title": "七上知识清单答案",
+            "icon": "📝",
+            "desc": "本资料内容：七上知识清单答案",
+            "date": "2026-12-18",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/七上知识清单答案.pdf"
           },
           {
             "title": "七下总知识清单",
