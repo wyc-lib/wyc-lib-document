@@ -164,20 +164,6 @@
         "desc": "本文件夹内容：七上所有历史学习资料",
         "files": [
           {
-            "title": "七上默写答案",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-12-02",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/七上默写答案.docx?"
-          },
-          {
-            "title": "七上默写题目",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-12-02",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/七上默写题目.docx?"
-          },
-          {
             "title": "七上知识清单压缩包",
             "icon": "📝",
             "desc": "本资料内容：所有七上默写的合集，由开发者整理",
@@ -1928,125 +1914,6 @@
     "desc": "本文件夹内容：-该文件已下架-",
     "folders": [
       {
-        "name": "知识清单",
-        "icon": "📚",
-        "desc": "本文件夹内容：-该文件已下架-",
-        "files": [
-          {
-            "title": "九上1-2课题目",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-09-27",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上1-2课题目.docx?"
-          },
-          {
-            "title": "九上1-2课答案",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-09-27",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上1-2课答案.docx?"
-          },
-          {
-            "title": "九上3-4课题目",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-09-27",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上3-4课题目.docx?"
-          },
-          {
-            "title": "九上3-4课答案",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-09-27",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上3-4课答案.docx?"
-          },
-          {
-            "title": "九上5-6课题目",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-09-27",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上5-6课题目.docx?"
-          },
-          {
-            "title": "九上5-6课答案",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-09-27",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上5-6课答案.docx?"
-          },
-          {
-            "title": "九上7-9课题目",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-09-27",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上7-9课题目.docx?"
-          },
-          {
-            "title": "九上7-9课答案",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-09-27",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上7-9课答案.docx?"
-          },
-          {
-            "title": "九上10-12课题目",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-10-09",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上10-12课题目.docx?"
-          },
-          {
-            "title": "九上10-12课答案",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-09-27",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上10-12课答案.docx?"
-          },
-          {
-            "title": "九上13-15课题目",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-10-06",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上13-15课题目.docx?"
-          },
-          {
-            "title": "九上13-15课答案",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-09-27",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上13-15课答案.docx?"
-          },
-          {
-            "title": "九上16-18课题目",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-10-25",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上16-18课题目.docx?"
-          },
-          {
-            "title": "九上16-18课答案",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-10-25",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上16-18课答案.docx?"
-          },
-          {
-            "title": "九上19-21课答案",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-10-25",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上19-21课答案.docx?"
-          },
-          {
-            "title": "九上总知识清单",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-10-25",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上总知识清单.pdf?"
-          }
-        ]
-      },
-      {
         "name": "试卷和其他",
         "icon": "📚",
         "desc": "本文件夹内容：九上所有试卷及其他",
@@ -2072,20 +1939,7 @@
             "date": "2026-08-26",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/八年级上册知识清单.pdf"
           },
-          {
-            "title": "九上历史小论文",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-11-08",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上历史小论文.docx?"
-          },
-          {
-            "title": "九上历史选择题专练",
-            "icon": "📝",
-            "desc": "本资料内容：-该文件已下架-",
-            "date": "2026-11-08",
-            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上历史选择题专练.docx?"
-          }
+         
         ]
       }
     ]
