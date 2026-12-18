@@ -1912,12 +1912,7 @@
     "name": "九上历史资料",
     "icon": "📚",
     "desc": "本文件夹内容：-该文件已下架-",
-    "folders": [
-      {
-        "name": "试卷和其他",
-        "icon": "📚",
-        "desc": "本文件夹内容：九上所有试卷及其他",
-        "files": [
+    "files": [
           {
             "title": "七上总知识清单",
             "icon": "📝",
@@ -1939,10 +1934,7 @@
             "date": "2026-08-26",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/八年级上册知识清单.pdf"
           }
-         
-        ]
-      }
-    ]
+      ]
   },
   {
     "name": "九上道法资料",
