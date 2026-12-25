@@ -1627,11 +1627,18 @@
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练习8.pdf"
           },
           {
-            "title": "周练习9题目",
+            "title": "周练习9",
             "icon": "📄",
-            "desc": "周练习9题目",
+            "desc": "周练习9",
             "date": "2026-12-19",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练习9.pdf"
+          },
+          {
+            "title": "周练习10",
+            "icon": "📄",
+            "desc": "周练习10",
+            "date": "2026-12-25",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练习10.pdf"
           }
         ]
       },
@@ -1947,6 +1954,13 @@
         "desc": "20261211回家作业",
         "date": "2026-12-11",
         "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/第六章练习.pdf"
+      },
+      {
+        "title": "化学周末作业",
+        "icon": "📄",
+        "desc": "化学周末作业",
+        "date": "2026-12-25",
+        "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/化学周末作业.docx"
       }
     ]
   },
