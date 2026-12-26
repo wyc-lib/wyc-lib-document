@@ -5,20 +5,11 @@
     {
       "title": "2027新年快乐",
       "text": "岁序更新，新章启卷。",
-      "detail": "愿大家在新的一年里，稳步深耕，学有所得，所求皆如愿。忘忧草将继续陪伴大家整理知识、沉淀积累，一同奔赴目标。
-       新年快乐。
-       Happy New Year
-       明けましておめでとう
-       새해 복 많이 받으세요
-       Feliz Año Nuevo
-       Bonne Année
-       Frohes Neues Jahr
-       С Новым годом
-       Feliz Ano Novo
-       Buon Anno",
+      "detail": "愿大家在新的一年里，稳步深耕，学有所得，所求皆如愿。\n忘忧草将继续陪伴大家整理知识、沉淀积累，一同奔赴目标。\n新年快乐\nHappy New Year\n明けましておめでとう\n새해 복 많이 받으세요\nFeliz Año Nuevo\nBonne Année\nFrohes Neues Jahr\nС Новым годом\nFeliz Ano Novo\nBuon Anno",
       "type": "info",
       "color": "#C53D49",
-      "icon": "book"
+      "icon": "book",
+      "date": "2026-12-26"
     },
     {
       "title": "加载提醒",
@@ -26,7 +17,8 @@
       "detail": "目前，由于Github网络加载限制，我们采用gh-proxy等镜像网站进行加载，资料更新后无法自动在您的客户端上更新。请点击资料搜索页面右上角的刷新按钮后刷新资料，以同步相关内容。若出现异常，可能是开发者正在更新资料，请耐心等候，感谢配合。",
       "type": "info",
       "color": "#2877b7",
-      "icon": "info"
+      "icon": "info",
+      "date": "2026-12-26"
     },
     {
       "title": "下次更新",
@@ -34,7 +26,8 @@
       "detail": "目前，公测版为V2.2 beta4，正式版为V2.1。下一次更新版本为V2.2正式版，将于2027.01.01零时准时更新。届时会在朋友圈发布公告，感谢配合。",
       "type": "success",
       "color": "#16835F",
-      "icon": "success"
+      "icon": "success",
+      "date": "2026-12-26"
     },
     {
       "title": "资料提醒",
@@ -42,7 +35,8 @@
       "detail": "目前为了访问的方便，全年级历史资料不包含九年级的历史资料。九上历史资料已单独列为另一文件夹，位于资料库首页，感谢理解。",
       "type": "info",
       "color": "#5B5FC7",
-      "icon": "update"
+      "icon": "update",
+      "date": "2026-12-26"
     },
     {
       "title": "付费资料",
@@ -50,7 +44,8 @@
       "detail": "为维护成绩安全，部分资料开启收费。收费文件将会上锁并标注价格，请联系开发者付款后领取密码解锁。",
       "type": "warning",
       "color": "#A34700",
-      "icon": "bell"
+      "icon": "bell",
+      "date": "2026-12-26"
     },
     {
       "title": "资料下架",
@@ -58,7 +53,8 @@
       "detail": "由于近期某人的极端做法，已采取反制措施，下架所有她共享的文件资料，仅保留之前的文件！",
       "type": "warning",
       "color": "#C53D49",
-      "icon": "bell"
+      "icon": "bell",
+      "date": "2026-12-26"
     }
   ]
 }
