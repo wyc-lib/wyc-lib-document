@@ -150,6 +150,20 @@
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上化学教材.pdf"
           }
         ]
+      },
+      {
+        "name": "九上电子教材",
+        "icon": "📚",
+        "desc": "本文件夹内容：九上主科新教材电子书",
+        "files": [
+          {
+            "title": "九下英语教材",
+            "icon": "📝",
+            "desc": "译林版2027春新版英语教材",
+            "date": "2026-12-28",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九下英语教材.pdf"
+          }
+        ]
       }
     ]
   },
@@ -1487,6 +1501,13 @@
           "desc": "20261211周末作业",
           "date": "2026-12-11",
           "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周末作业生活素材加工整理.pdf"
+        },
+        {
+          "title": "202612语文月考答案",
+          "icon": "📝",
+          "desc": "202612语文月考答案",
+          "date": "2026-12-28",
+          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/202612语文月考答案.pdf"
         }
       ]
   },
@@ -1814,6 +1835,13 @@
             "desc": "圆单元练习12.17",
             "date": "2026-12-21",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/圆单元练习12.17.docx"
+          },
+          {
+            "title": "12.23数学",
+            "icon": "📄",
+            "desc": "圆的解答训练6 当堂练习",
+            "date": "2026-12-28",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/12.23数学.docx"
           }
         ]
       }
@@ -1924,6 +1952,13 @@
             "desc": "来源于QQ群",
             "date": "2026-12-27",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/My favourite film.docx "
+          },
+          {
+            "title": "9A期末作文复习",
+            "icon": "📄",
+            "desc": "来源于QQ群",
+            "date": "2026-12-28",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/9A期末作文复习.docx "
           }
         ]
       }
