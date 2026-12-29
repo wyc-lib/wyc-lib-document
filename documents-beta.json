@@ -1660,6 +1660,13 @@
             "desc": "周练习10",
             "date": "2026-12-25",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练习10.pdf"
+          },
+          {
+            "title": "周练习11",
+            "icon": "📄",
+            "desc": "周练习11",
+            "date": "2026-12-29",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周练习11.pdf"
           }
         ]
       },
@@ -1842,6 +1849,13 @@
             "desc": "圆的解答训练6 当堂练习",
             "date": "2026-12-28",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/12.23数学.docx"
+          },
+          {
+            "title": "期末解答训练2",
+            "icon": "📄",
+            "desc": "期末解答训练2",
+            "date": "2026-12-29",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/期末解答训练2.pdf"
           }
         ]
       }
