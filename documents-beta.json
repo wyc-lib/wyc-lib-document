@@ -1765,6 +1765,13 @@
             "desc": "九上数学期中试卷答案",
             "date": "2026-11-15",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上数学期中试卷答案.pdf"
+          },
+          {
+            "title": "12月数学月考",
+            "icon": "📝",
+            "desc": "12月数学月考",
+            "date": "2026-12-31",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/数学圆的综合卷1225.docx"
           }
         ]
       },
