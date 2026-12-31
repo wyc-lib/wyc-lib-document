@@ -3,6 +3,15 @@
   "speed": 2500,
   "items": [
     {
+      "title": "跨年夜通宵更新",
+      "text": "关于V2.2的更新",
+      "detail": "2027-01-01 00:00准时更新忘忧草 \n开发者今晚通宵在线，敬请期待",
+      "type": "success",
+      "color": "#16835F",
+      "icon": "success",
+      "date": "2026-12-31"
+    },
+    {
       "title": "2027新年快乐",
       "text": "岁序更新，新章启卷。",
       "detail": "愿大家在新的一年里，稳步深耕，学有所得，所求皆如愿。\n忘忧草将继续陪伴大家整理知识、沉淀积累，一同奔赴目标。\n\n新年快乐\nHappy New Year\n明けましておめでとう\n새해 복 많이 받으세요\nFeliz Año Nuevo\nBonne Année\nFrohes Neues Jahr\nС Новым годом\nFeliz Ano Novo\nBuon Anno",
@@ -18,15 +27,6 @@
       "type": "info",
       "color": "#2877b7",
       "icon": "info",
-      "date": "2026-12-26"
-    },
-    {
-      "title": "下次更新",
-      "text": "有关最新版本忘忧草的更新",
-      "detail": "目前，公测版为V2.2 beta4，正式版为V2.1。\n下一次更新版本为V2.2正式版，将于2027.01.01零时准时更新。\n届时会在朋友圈发布公告，感谢配合。",
-      "type": "success",
-      "color": "#16835F",
-      "icon": "success",
       "date": "2026-12-26"
     },
     {
