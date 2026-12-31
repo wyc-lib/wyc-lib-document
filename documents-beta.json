@@ -1508,6 +1508,55 @@
           "desc": "202612语文月考答案",
           "date": "2026-12-28",
           "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/202612语文月考答案.pdf"
+        },
+        {
+          "title": "成长作文评阅",
+          "icon": "📝",
+          "desc": "成长作文评阅",
+          "date": "2026-12-31",
+          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/成长作文评阅.pdf"
+        },
+        {
+          "title": "故乡讲义",
+          "icon": "📝",
+          "desc": "故乡讲义",
+          "date": "2026-12-31",
+          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/故乡.docx"
+        },
+        {
+          "title": "故乡讲义答案",
+          "icon": "📝",
+          "desc": "故乡",
+          "date": "2026-12-31",
+          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/故乡答案.docx"
+        },
+        {
+          "title": "我的叔叔于勒讲义",
+          "icon": "📝",
+          "desc": "我的叔叔于勒讲义",
+          "date": "2026-12-31",
+          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/我的叔叔于勒.docx"
+        },
+        {
+          "title": "我的叔叔于勒讲义答案",
+          "icon": "📝",
+          "desc": "我的叔叔于勒讲义答案",
+          "date": "2026-12-31",
+          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/我的叔叔于勒答案.docx"
+        },
+        {
+          "title": "唐诗三百首知识梳理",
+          "icon": "📝",
+          "desc": "唐诗三百首知识梳理",
+          "date": "2026-12-31",
+          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/唐诗三百首知识梳理.docx"
+        },
+        {
+          "title": "12月小诊断",
+          "icon": "📝",
+          "desc": "12月小诊断",
+          "date": "2026-12-31",
+          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/12月小诊断.docx"
         }
       ]
   },
