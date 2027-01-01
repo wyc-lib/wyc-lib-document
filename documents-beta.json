@@ -152,9 +152,9 @@
         ]
       },
       {
-        "name": "九上电子教材",
+        "name": "九下电子教材",
         "icon": "📚",
-        "desc": "本文件夹内容：九上主科新教材电子书",
+        "desc": "本文件夹内容：九下主科新教材电子书",
         "files": [
           {
             "title": "九下英语教材",
@@ -1463,100 +1463,121 @@
     ]
   },
     {
-    "name": "九上语文资料",
-    "icon": "📚",
-    "desc": "本文件夹内容：九上所有语文学习资料",
-    "files": [
+      "name": "九上语文资料",
+      "icon": "📚",
+      "desc": "本文件夹内容：九上所有语文学习资料",
+      "folders": [
         {
-          "title": "九上第三单元知识清单",
-          "icon": "📝",
-          "desc": "无介绍",
-          "date": "2026-10-25",
-          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上第三单元知识清单.docx"
+          "name": "知识合集",
+          "icon": "📚",
+          "desc": "本文件夹内容：语文知识清单、学习资料汇总",
+          "files": [
+            {
+              "title": "九上第三单元知识清单",
+              "icon": "📝",
+              "desc": "无介绍",
+              "date": "2026-10-25",
+              "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/九上第三单元知识清单.docx"
+            },
+            {
+              "title": "唐诗三百首知识梳理",
+              "icon": "📝",
+              "desc": "唐诗三百首知识梳理",
+              "date": "2026-12-31",
+              "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/唐诗三百首知识梳理.docx"
+            }
+          ]
         },
         {
-          "title": "第六单元文言文联读预习单答案",
-          "icon": "📝",
-          "desc": "秋假作业官方答案",
-          "date": "2026-11-22",
-          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/第六单元文言文联读预习单参考答案.docx"
+          "name": "讲义合集",
+          "icon": "📚",
+          "desc": "本文件夹内容：语文讲义、答案汇总",
+          "files": [
+            {
+              "title": "第六单元文言文联读预习单答案",
+              "icon": "📝",
+              "desc": "秋假作业官方答案",
+              "date": "2026-11-22",
+              "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/第六单元文言文联读预习单参考答案.docx"
+            },
+            {
+              "title": "202612语文月考答案",
+              "icon": "📝",
+              "desc": "202612语文月考答案",
+              "date": "2026-12-28",
+              "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/202612语文月考答案.pdf"
+            },
+            {
+              "title": "成长作文评阅",
+              "icon": "📝",
+              "desc": "成长作文评阅",
+              "date": "2026-12-31",
+              "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/成长作文评阅.pdf"
+            },
+            {
+              "title": "故乡讲义",
+              "icon": "📝",
+              "desc": "故乡讲义",
+              "date": "2026-12-31",
+              "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/故乡.docx"
+            },
+            {
+              "title": "故乡讲义答案",
+              "icon": "📝",
+              "desc": "故乡",
+              "date": "2026-12-31",
+              "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/故乡答案.docx"
+            },
+            {
+              "title": "我的叔叔于勒讲义",
+              "icon": "📝",
+              "desc": "我的叔叔于勒讲义",
+              "date": "2026-12-31",
+              "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/我的叔叔于勒.docx"
+            },
+            {
+              "title": "我的叔叔于勒讲义答案",
+              "icon": "📝",
+              "desc": "我的叔叔于勒讲义答案",
+              "date": "2026-12-31",
+              "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/我的叔叔于勒答案.docx"
+            },
+            {
+              "title": "12月小诊断",
+              "icon": "📝",
+              "desc": "12月小诊断",
+              "date": "2026-12-31",
+              "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/12月小诊断.docx"
+            }
+          ]
         },
         {
-          "title": "小院晒被写景片段赏析",
-          "icon": "📝",
-          "desc": "20261127周末小练笔优秀范例",
-          "date": "2026-12-04",
-          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/习作点评.pdf"
-        },
-        {
-          "title": "苏州园林写景片段赏析",
-          "icon": "📝",
-          "desc": "20261204周末小练笔优秀范例",
-          "date": "2026-12-11",
-          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/苏州园林写景片段赏析.pdf"
-        },
-        {
-          "title": "周末作业生活素材加工整理",
-          "icon": "📝",
-          "desc": "20261211周末作业",
-          "date": "2026-12-11",
-          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周末作业生活素材加工整理.pdf"
-        },
-        {
-          "title": "202612语文月考答案",
-          "icon": "📝",
-          "desc": "202612语文月考答案",
-          "date": "2026-12-28",
-          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/202612语文月考答案.pdf"
-        },
-        {
-          "title": "成长作文评阅",
-          "icon": "📝",
-          "desc": "成长作文评阅",
-          "date": "2026-12-31",
-          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/成长作文评阅.pdf"
-        },
-        {
-          "title": "故乡讲义",
-          "icon": "📝",
-          "desc": "故乡讲义",
-          "date": "2026-12-31",
-          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/故乡.docx"
-        },
-        {
-          "title": "故乡讲义答案",
-          "icon": "📝",
-          "desc": "故乡",
-          "date": "2026-12-31",
-          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/故乡答案.docx"
-        },
-        {
-          "title": "我的叔叔于勒讲义",
-          "icon": "📝",
-          "desc": "我的叔叔于勒讲义",
-          "date": "2026-12-31",
-          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/我的叔叔于勒.docx"
-        },
-        {
-          "title": "我的叔叔于勒讲义答案",
-          "icon": "📝",
-          "desc": "我的叔叔于勒讲义答案",
-          "date": "2026-12-31",
-          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/我的叔叔于勒答案.docx"
-        },
-        {
-          "title": "唐诗三百首知识梳理",
-          "icon": "📝",
-          "desc": "唐诗三百首知识梳理",
-          "date": "2026-12-31",
-          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/唐诗三百首知识梳理.docx"
-        },
-        {
-          "title": "12月小诊断",
-          "icon": "📝",
-          "desc": "12月小诊断",
-          "date": "2026-12-31",
-          "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/12月小诊断.docx"
+          "name": "习作合集",
+          "icon": "📚",
+          "desc": "本文件夹内容：写作片段赏析、优化建议汇总",
+          "files": [    
+            {
+              "title": "小院晒被写景片段赏析",
+              "icon": "📝",
+              "desc": "20261127周末小练笔优秀范例",
+              "date": "2026-12-04",
+              "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/习作点评.pdf"
+            },
+            {
+              "title": "苏州园林写景片段赏析",
+              "icon": "📝",
+              "desc": "20261204周末小练笔优秀范例",
+              "date": "2026-12-11",
+              "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/苏州园林写景片段赏析.pdf"
+            },
+            {
+              "title": "周末作业生活素材加工整理",
+              "icon": "📝",
+              "desc": "20261211周末作业",
+              "date": "2026-12-11",
+              "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/周末作业生活素材加工整理.pdf"
+            }
+          ]
         }
       ]
   },
@@ -2079,7 +2100,7 @@
   {
     "name": "九上历史资料",
     "icon": "📚",
-    "desc": "本文件夹内容：九上历史资料。【重要通知】由于近期某人极端做法，已采取反制措施，下架所有她共享的文件资料，仅保留之前的文件！",
+    "desc": "本文件夹内容：九上历史资料",
     "files": [
           {
             "title": "七上知识清单题目",
