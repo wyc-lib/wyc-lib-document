@@ -2131,11 +2131,18 @@
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/七下知识清单答案.pdf"
           },
           {
-            "title": "八上总知识清单",
+            "title": "八上知识清单题目",
             "icon": "📝",
-            "desc": "八上总知识清单",
+            "desc": "八上知识清单题目",
             "date": "2026-08-26",
             "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/八年级上册知识清单.pdf"
+          },
+          {
+            "title": "八上知识清单答案",
+            "icon": "📝",
+            "desc": "八上知识清单答案",
+            "date": "2027-01-01",
+            "file": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/八上知识清单答案.docx"
           }
       ]
   },
