@@ -2,6 +2,15 @@
   "interval": 5000,
   "items": [
     {
+      "title": "元旦快乐",
+      "subtitle": "查看最新日历内容 →",
+      "image": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/newyear.png",
+      "alt": "元旦",
+      "link": "https://www.haorili.cn/",
+      "newTab": true,
+      "enabled": true
+    },
+    {
       "title": "欢迎访问",
       "subtitle": "查看最新资料更新 →",
       "image": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/忘忧草背景.jpg",
@@ -16,15 +25,6 @@
       "image": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/其道大光.jpg",
       "alt": "教室背景",
       "link": "https://pj.gusuedu.cn/",
-      "newTab": true,
-      "enabled": true
-    },
-    {
-      "title": "2026进入尾声",
-      "subtitle": "查看新年倒计时 →",
-      "image": "https://raw.githubusercontent.com/wyc-lib/wyc-lib-document/main/里约风景.jpg",
-      "alt": "里约风景",
-      "link": "https://clockhub.app/zh-CN/countdown-2027-new-year",
       "newTab": true,
       "enabled": true
     }
